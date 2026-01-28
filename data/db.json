@@ -1,0 +1,263 @@
+{
+  "users": [
+    {
+      "id": "res001",
+      "email": "resident@test.com",
+      "password": "password123",
+      "name": "Rahul Sharma",
+      "role": "resident",
+      "flat": "A-101",
+      "building": "Tower A",
+      "phone": "+91 98765 43210",
+      "emergencyContacts": [
+        {
+          "name": "Priya Sharma",
+          "relation": "Wife",
+          "phone": "+91 98765 43211"
+        }
+      ],
+      "createdAt": "2026-01-01T10:00:00Z"
+    },
+    {
+      "id": "res002",
+      "email": "resident2@test.com",
+      "password": "password123",
+      "name": "Ananya Patel",
+      "role": "resident",
+      "flat": "B-205",
+      "building": "Tower B",
+      "phone": "+91 98765 43220",
+      "emergencyContacts": [],
+      "createdAt": "2026-01-02T10:00:00Z"
+    },
+    {
+      "id": "mgr001",
+      "email": "manager@test.com",
+      "password": "password123",
+      "name": "Suresh Kumar",
+      "role": "management",
+      "designation": "Society Manager",
+      "phone": "+91 98765 00001",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "mgr002",
+      "email": "security@test.com",
+      "password": "password123",
+      "name": "Rajesh Singh",
+      "role": "management",
+      "designation": "Security Head",
+      "phone": "+91 98765 00002",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "resp001",
+      "email": "responder@test.com",
+      "password": "password123",
+      "name": "Dr. Amit Verma",
+      "role": "responder",
+      "department": "Medical",
+      "phone": "+91 98765 11111",
+      "available": true,
+      "createdAt": "2026-01-01T09:00:00Z"
+    },
+    {
+      "id": "resp002",
+      "email": "fire@test.com",
+      "password": "password123",
+      "name": "Vikram Yadav",
+      "role": "responder",
+      "department": "Fire",
+      "phone": "+91 98765 22222",
+      "available": true,
+      "createdAt": "2026-01-01T09:00:00Z"
+    }
+  ],
+  "emergencies": [
+    {
+      "id": "emg001",
+      "type": "Fire",
+      "title": "Kitchen Fire in A-302",
+      "description": "Small fire started in kitchen due to gas leak. Residents evacuated safely.",
+      "location": {
+        "building": "Tower A",
+        "flat": "A-302",
+        "floor": 3
+      },
+      "urgency": "high",
+      "status": "resolved",
+      "reportedBy": "res001",
+      "reportedAt": "2026-01-20T14:30:00Z",
+      "assignedTo": "resp002",
+      "resolvedAt": "2026-01-20T15:45:00Z",
+      "updates": [
+        {
+          "time": "2026-01-20T14:35:00Z",
+          "message": "Fire brigade notified",
+          "by": "mgr001"
+        },
+        {
+          "time": "2026-01-20T14:45:00Z",
+          "message": "Responder on site",
+          "by": "resp002"
+        },
+        {
+          "time": "2026-01-20T15:45:00Z",
+          "message": "Fire extinguished, area safe",
+          "by": "resp002"
+        }
+      ]
+    },
+    {
+      "id": "emg002",
+      "type": "Medical",
+      "title": "Senior Citizen Needs Medical Help",
+      "description": "Elderly resident feeling chest pain and dizziness.",
+      "location": {
+        "building": "Tower B",
+        "flat": "B-501",
+        "floor": 5
+      },
+      "urgency": "critical",
+      "status": "resolved",
+      "reportedBy": "res002",
+      "reportedAt": "2026-01-26T15:00:00Z",
+      "assignedTo": "resp001",
+      "updates": [
+        {
+          "time": "2026-01-26T15:02:00Z",
+          "message": "Medical team dispatched",
+          "by": "mgr001"
+        },
+        {
+          "time": "2026-01-26T15:10:00Z",
+          "message": "Doctor on site, assessing patient",
+          "by": "resp001"
+        }
+      ]
+    },
+    {
+      "id": "emg1769427180048",
+      "type": "Natural",
+      "title": "flood",
+      "description": "flood in our city",
+      "location": {
+        "building": "Tower A",
+        "flat": "A-101",
+        "floor": 0
+      },
+      "urgency": "high",
+      "reportedBy": "res001",
+      "status": "active",
+      "reportedAt": "2026-01-26T11:33:00.048Z",
+      "updates": []
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif001",
+      "title": "Monthly Fire Drill",
+      "message": "Fire drill scheduled for January 28th at 10:00 AM. All residents are requested to participate.",
+      "type": "announcement",
+      "createdBy": "mgr001",
+      "createdAt": "2026-01-25T10:00:00Z",
+      "targetAudience": "all",
+      "read": []
+    },
+    {
+      "id": "notif002",
+      "title": "Emergency Contact Update Required",
+      "message": "Please update your emergency contact details in your profile.",
+      "type": "reminder",
+      "createdBy": "mgr001",
+      "createdAt": "2026-01-24T09:00:00Z",
+      "targetAudience": "residents",
+      "read": [
+        "res001"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "rsrc001",
+      "name": "Fire Extinguishers",
+      "category": "Fire Safety",
+      "quantity": 24,
+      "location": "All Floors",
+      "lastInspection": "2026-01-15"
+    },
+    {
+      "id": "rsrc002",
+      "name": "First Aid Kits",
+      "category": "Medical",
+      "quantity": 12,
+      "location": "Security Office",
+      "lastInspection": "2026-01-10"
+    },
+    {
+      "id": "rsrc003",
+      "name": "Emergency Stretchers",
+      "category": "Medical",
+      "quantity": 4,
+      "location": "Ground Floor",
+      "lastInspection": "2026-01-12"
+    },
+    {
+      "id": "rsrc004",
+      "name": "Emergency Lights",
+      "category": "Power",
+      "quantity": 50,
+      "location": "All Common Areas",
+      "lastInspection": "2026-01-20"
+    }
+  ],
+  "drills": [
+    {
+      "id": "drill001",
+      "type": "Fire",
+      "scheduledDate": "2026-01-28T10:00:00Z",
+      "status": "scheduled",
+      "createdBy": "mgr001",
+      "attendees": [],
+      "notes": ""
+    }
+  ],
+  "emergencyContacts": [
+    {
+      "id": "ec001",
+      "name": "Fire Department",
+      "phone": "101",
+      "type": "Fire"
+    },
+    {
+      "id": "ec002",
+      "name": "Ambulance",
+      "phone": "102",
+      "type": "Medical"
+    },
+    {
+      "id": "ec003",
+      "name": "Police",
+      "phone": "100",
+      "type": "Security"
+    },
+    {
+      "id": "ec004",
+      "name": "Society Security",
+      "phone": "+91 98765 00000",
+      "type": "Security"
+    },
+    {
+      "id": "ec005",
+      "name": "Gas Emergency",
+      "phone": "1906",
+      "type": "Gas"
+    },
+    {
+      "id": "ec006",
+      "name": "Electricity Emergency",
+      "phone": "1912",
+      "type": "Power"
+    }
+  ]
+}
